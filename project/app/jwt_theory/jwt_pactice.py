@@ -32,7 +32,7 @@ print(encode_token)
 fake_secret = 'kfdhgkjdh'
 decode_data = jwt.decode(
     jwt=encode_token,
-    key="JWT_SECRET",
+    key=JWT_SECRET,
     algorithms=[ALGORITHM],
     # options={
             # "verify_signature": True,
