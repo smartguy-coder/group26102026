@@ -10,4 +10,5 @@ uv run -m pytest .
 uv run -m pytest . -v -s
 
 uv add pyjwt
+uv add python-dotenv 
 
