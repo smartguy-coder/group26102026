@@ -5,7 +5,6 @@ load_dotenv()
 
 JWT_SECRET = os.getenv('JWT_SECRET_DATA')
 
-print(JWT_SECRET)
 # print(os.environ.items())
 
 REDIS_HOST=os.getenv('REDIS_HOST')

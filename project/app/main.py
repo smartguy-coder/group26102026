@@ -1,1 +1,1 @@
-from redis_utils import client
+from redis_utils import consumer
