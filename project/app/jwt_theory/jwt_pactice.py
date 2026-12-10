@@ -3,7 +3,8 @@ import time
 import jwt
 import datetime
 
-JWT_SECRET = 'lkjdfjhbfgbklf565555555555555555555555555555555555gbkhjklhkjfgbhkjhkh'
+from settings import JWT_SECRET
+
 ALGORITHM = "HS512"
 
 
