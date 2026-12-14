@@ -1,1 +1,1 @@
-from redis_utils import consumer
+from s3 import s3_client
